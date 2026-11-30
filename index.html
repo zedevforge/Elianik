@@ -1,0 +1,967 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>پودر رولاکس پلاس</title>
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- هدر -->
+    <header class="site-header py-3">
+      <div class="container">
+        <div class="d-flex align-items-center flex-wrap gap-3">
+          <!-- لوگو -->
+          <a href="#" class="logo">
+            <img
+              src="images/logo-lorem.png"
+              class="header-logo"
+              alt="LOREM IPSUM"
+            />
+          </a>
+
+          <!-- دکمه دسته‌بندی (در موبایل مخفی) -->
+          <button
+            class="btn btn-primary category-btn d-none d-lg-block text-nowrap"
+          >
+            <i class="bi bi-list"></i> دسته بندی کالا ها
+          </button>
+
+          <!-- جستجو (در موبایل ردیف جدا) -->
+          <form class="search-box">
+            <input
+              type="text"
+              placeholder="کالای مورد نظر خود را جستجو کنید ..."
+            />
+            <button type="button"><i class="bi bi-search"></i></button>
+          </form>
+
+          <!-- شهر، کاربر، سبد -->
+          <div class="header-actions">
+            <a href="#" class="icon-box city-btn d-none d-lg-flex">
+              <i class="bi bi-geo-alt-fill"></i> انتخاب شهر
+            </a>
+            <a href="#" class="icon-box"><i class="bi bi-person"></i></a>
+            <a href="#" class="icon-box">
+              <i class="bi bi-cart3"></i>
+              <span id="cartCount" class="cart-badge">0</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- مسیر راهنما -->
+    <nav class="container py-3">
+      <ol class="breadcrumb mb-0">
+        <li class="breadcrumb-item"><a href="#">فروشگاه اینترنتی داروپ</a></li>
+        <li class="breadcrumb-item"><a href="#">داروهای گیاهی</a></li>
+        <li class="breadcrumb-item active">دارو گیاهی يبوست</li>
+      </ol>
+    </nav>
+
+    <!---------- بخش اصلی محصول ------------>
+    <main class="container pb-5">
+      <div class="product-card">
+        <div class="row g-4">
+          <!-- گالری -->
+          <div class="col-lg-4">
+            <div class="gallery-box">
+              <div class="gallery-tools">
+                <button type="button" id="zoomBtn" title="بزرگنمایی">
+                  <i class="bi bi-zoom-in"></i>
+                </button>
+                <button type="button" id="shareBtn" title="کپی لینک">
+                  <i class="bi bi-share"></i>
+                </button>
+                <a href="#reviews" title="دیدگاه‌ها"
+                  ><i class="bi bi-chat"></i
+                ></a>
+                <button type="button" id="bellBtn" title="خبرم کن">
+                  <i class="bi bi-bell"></i>
+                </button>
+                <button type="button" title="نمودار قیمت">
+                  <i class="bi bi-graph-up"></i>
+                </button>
+              </div>
+
+              <div class="swiper gallery-swiper" id="gallerySwiper" dir="rtl">
+                <div class="swiper-wrapper">
+                  <div class="swiper-slide">
+                    <img
+                      src="images/product-main.webp"
+                      alt="پودر رولاکس پلاس"
+                    />
+                  </div>
+                  <div class="swiper-slide">
+                    <img src="images/product-2.webp" alt="" />
+                  </div>
+                  <div class="swiper-slide">
+                    <img src="images/product-3.webp" alt="" />
+                  </div>
+                  <div class="swiper-slide">
+                    <img src="images/product-4.webp" alt="" />
+                  </div>
+                  <div class="swiper-slide">
+                    <img src="images/product-5.webp" alt="" />
+                  </div>
+                </div>
+                <div class="swiper-pagination"></div>
+              </div>
+            </div>
+
+            <div class="gallery-thumbs">
+              <button type="button" class="thumb active">
+                <img src="images/product-main.webp" alt="" />
+              </button>
+              <button type="button" class="thumb">
+                <img src="images/product-2.webp" alt="" />
+              </button>
+              <button type="button" class="thumb">
+                <img src="images/product-3.webp" alt="" />
+              </button>
+              <button type="button" class="thumb">
+                <img src="images/product-4.webp" alt="" />
+              </button>
+              <button type="button" class="thumb">
+                <img src="images/product-5.webp" alt="" />
+                <i class="bi bi-play-circle-fill thumb-play"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- اطلاعات + خرید -->
+          <div class="col-lg-8">
+            <!-- ردیف بالا: برند (نوار فروش ویژه در مرحله ۳ اینجا اضافه می‌شود) -->
+            <div class="top-row">
+              <div class="brand-row">
+                <img
+                  class="brand-logo"
+                  src="images/logo-ghaem.jpg"
+                  alt="قائم دارو"
+                />
+                <a href="#">قائم دارو</a>
+                <span class="dot"></span>
+                <a href="#">دارو گیاهی يبوست قائم دارو</a>
+              </div>
+
+              <!-- نوار فروش ویژه -->
+              <div class="sale-strip">
+                <span class="discount-badge"
+                  ><strong>%10</strong><small>تخفیف</small></span
+                >
+                <strong class="sale-title">فـروش ویـژه</strong>
+                <div class="countdown">
+                  <div>
+                    <strong id="cdSeconds">۴۸</strong><span>ثانیه</span>
+                  </div>
+                  <div><strong id="cdMinutes">۴</strong><span>دقیقه</span></div>
+                  <div><strong id="cdHours">۱۵</strong><span>ساعت</span></div>
+                  <div><strong id="cdDays">۵۶</strong><span>روز</span></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="row g-4">
+              <!-- اطلاعات -->
+              <div class="col-lg-8">
+                <h1 class="product-title">پودر رولاکس پلاس</h1>
+                <div class="product-en">Rulax Plus</div>
+
+                <div
+                  class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3"
+                >
+                  <div><strong>نوع:</strong> LOQ ۱۵IRX۹</div>
+                  <div class="rating">
+                    دیدگاه کاربران (2 دیدگاه)
+                    <span class="dot"></span>
+                    <i class="bi bi-star-fill"></i>
+                    <strong>۴</strong>
+                  </div>
+                </div>
+
+                <div class="mb-4">
+                  <div class="mb-2">
+                    <strong>رنگ:</strong> <span id="colorName">قهوه‌ای</span>
+                  </div>
+                  <div class="d-flex flex-wrap gap-2">
+                    <button
+                      type="button"
+                      class="color-dot active"
+                      style="--c: #804a00"
+                      data-name="قهوه‌ای"
+                    ></button>
+                    <button
+                      type="button"
+                      class="color-dot"
+                      style="--c: #00ff4c"
+                      data-name="سبز"
+                    ></button>
+                    <button
+                      type="button"
+                      class="color-dot"
+                      style="--c: #dedede"
+                      data-name="طوسی"
+                    ></button>
+                    <button
+                      type="button"
+                      class="color-dot"
+                      style="--c: #ff0000"
+                      data-name="قرمز"
+                    ></button>
+                    <button
+                      type="button"
+                      class="color-dot"
+                      style="--c: #a1a1a1"
+                      data-name="خاکستری"
+                    ></button>
+                    <button
+                      type="button"
+                      class="color-dot"
+                      style="--c: #0040ff"
+                      data-name="آبی"
+                    ></button>
+                    <button
+                      type="button"
+                      class="color-dot"
+                      style="--c: #fffbe5"
+                      data-name="کرم"
+                    ></button>
+                  </div>
+                </div>
+
+                <div
+                  class="d-flex justify-content-between align-items-center mb-2"
+                >
+                  <strong>توضیحات:</strong>
+                  <a href="#intro" class="more-link"
+                    >توضیحات بیشتر <i class="bi bi-arrow-left"></i
+                  ></a>
+                </div>
+                <p class="desc-clamp">
+                  توضیحات کلی لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از
+                  صنعت چاپ، و با استفاده از طراحان گرافیک است، چاپگرها و متون
+                  بلکه روزنامه و مجله در ستون و سطرآنچنان که لازم است، و برای
+                  شرایط فعلی تکنولوژی مورد نیاز، و کاربردهای متنوع با هدف بهبود
+                  ابزارهای کاربردی می باشد، کتابهای زیادی در شصت و سه درصد گذشته
+                  حال و آینده، شناخت فراوان جامعه و متخصصان را می طلبد، تا با
+                  نرم افزارها شناخت بیشتری را برای طراحان رایانه ای علی الخصوص
+                  طراحان خلاقی، و فرهنگ پیشرو در زبان فارسی ایجاد کرد، در این
+                  صورت می توان امید داشت که تمام و دشواری موجود
+                </p>
+
+                <div
+                  class="d-flex justify-content-between align-items-center mb-2"
+                >
+                  <strong>ویژگی‌ها:</strong>
+                  <button type="button" id="featuresBtn" class="more-link">
+                    <span>نمایش بیشتر</span> <i class="bi bi-arrow-left"></i>
+                  </button>
+                </div>
+                <div class="features" id="features">
+                  <div class="feature">
+                    <span>روش مصرف:</span><strong>خوراکی</strong>
+                  </div>
+                  <div class="feature">
+                    <span>شکل محصول:</span><strong>قرص</strong>
+                  </div>
+                  <div class="feature">
+                    <span>مناسب برای:</span><strong>کودکان</strong>
+                  </div>
+                  <div class="feature">
+                    <span>منع مصرف:</span><strong>ندارد</strong>
+                  </div>
+                  <div class="feature extra d-none">
+                    <span>وزن بسته:</span><strong>۵۰۰ گرم</strong>
+                  </div>
+                  <div class="feature extra d-none">
+                    <span>کشور تولید کننده:</span><strong>ایران</strong>
+                  </div>
+                </div>
+              </div>
+
+              <!-- ستون خرید -->
+              <div class="col-lg-4">
+                <div class="buy-box">
+                  <div class="buy-row">
+                    فروشنده: <strong class="text-primary">داروپ</strong>
+                  </div>
+                  <div class="buy-row">گارانتی: <strong>سام سرویس</strong></div>
+                  <div class="buy-row">
+                    <i class="bi bi-info-circle"></i> فقط
+                    <span id="stockCount">6</span> کالا باقی مانده
+                  </div>
+
+                  <div class="price-row">
+                    <span>قیمت:</span>
+                    <div class="price">
+                      <del>۱۷۵,۵۰۰ تومان</del>
+                      <div class="price-now">
+                        <strong>۱۵۷,۵۰۰</strong> تومان
+                      </div>
+                    </div>
+                  </div>
+
+                  <button type="button" class="buy-btn add-to-cart">
+                    <span class="buy-btn-icon"
+                      ><i class="bi bi-cart3"></i
+                    ></span>
+                    اضافه به سبد خرید
+                  </button>
+                </div>
+                <div class="side-box">
+                  <i class="bi bi-telephone"></i>
+                  <span>برای مشاوره با شماره ۰۹۱۱۰۰۰۱۳۷۰ تماس بگیرید.</span>
+                </div>
+
+                <div class="side-box d-block">
+                  <div class="mb-3">
+                    این محصول را می‌توانید اقساطی تهیه کنید.
+                  </div>
+                  <img
+                    src="images/installments.png"
+                    class="installments-img"
+                    alt="درگاه‌های اقساط"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- دیگر کالاهای برند / مرتبط / مشابه -->
+    <section class="container pb-4">
+      <div class="related-box">
+        <div class="related-tabs">
+          <button type="button" class="related-tab" data-tab="similar">
+            <i class="bi bi-file-text"></i> کالاهای مشابه
+          </button>
+          <button type="button" class="related-tab" data-tab="related">
+            <i class="bi bi-file-text"></i> کالاهای مرتبط
+          </button>
+          <button type="button" class="related-tab active" data-tab="brand">
+            <i class="bi bi-file-text"></i> دیگر کالاهای این برند
+          </button>
+        </div>
+
+        <div class="related-slider">
+          <div class="swiper blue-dots" id="relatedSwiper" dir="rtl">
+            <div class="swiper-wrapper"></div>
+            <div class="swiper-pagination"></div>
+          </div>
+          <button type="button" class="slider-btn rel-prev">
+            <i class="bi bi-arrow-right"></i>
+          </button>
+          <button type="button" class="slider-btn rel-next">
+            <i class="bi bi-arrow-left"></i>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- جعبه اصلی: تب‌ها + محتوا + باکس خرید چسبان -->
+    <section class="container pb-4">
+      <div class="page-box">
+        <!-- نوار تب‌ها (چسبان) -->
+        <nav class="page-tabs" id="pageTabs">
+          <a href="#intro" class="page-tab active"
+            ><i class="bi bi-file-text"></i> معرفی محصول</a
+          >
+          <a href="#details" class="page-tab"
+            ><i class="bi bi-file-text"></i> توضیحات تخصصی</a
+          >
+          <a href="#brochures" class="page-tab"
+            ><i class="bi bi-file-text"></i> بروشورها</a
+          >
+          <a href="#brochures" class="page-tab"
+            ><i class="bi bi-file-text"></i> بروشورها</a
+          >
+          <a href="#specs" class="page-tab"
+            ><i class="bi bi-list-ul"></i> مشخصات</a
+          >
+          <a href="#reviews" class="page-tab"
+            ><i class="bi bi-chat-left-text"></i> دیدگاه‌ها</a
+          >
+          <a href="#qa" class="page-tab"
+            ><i class="bi bi-question-circle"></i> پرسش و پاسخ</a
+          >
+          <a href="#faq" class="page-tab"
+            ><i class="bi bi-question-circle"></i> سوالات متداول</a
+          >
+        </nav>
+
+        <div class="page-body">
+          <div class="row g-3">
+            <!-- ستون محتوا -->
+            <div class="col-lg page-content">
+              <section id="intro" class="page-section">
+                <h2 class="section-title">معرفی محصول</h2>
+                <p class="page-text">
+                  توضیحات کلی لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از
+                  صنعت چاپ، و با استفاده از طراحان گرافیک است، چاپگرها و متون
+                  بلکه روزنامه و مجله در ستون و سطرآنچنان که لازم است، و برای
+                  شرایط فعلی تکنولوژی مورد نیاز، و کاربردهای متنوع با هدف بهبود
+                  ابزارهای کاربردی می باشد، کتابهای زیادی در شصت و سه درصد گذشته
+                  حال و آینده، شناخت فراوان جامعه و متخصصان را می طلبد، تا با
+                  نرم افزارها شناخت بیشتری را برای طراحان رایانه ای علی الخصوص
+                  طراحان خلاقی، و فرهنگ پیشرو در زبان فارسی ایجاد کرد، در این
+                  صورت می توان امید داشت که تمام و دشواری موجود در ارائه
+                  راهکارها، و شرایط سخت تایپ به پایان رسد و زمان مورد نیاز شامل
+                  حروفچینی دستاوردهای اصلی، و جوابگوی سوالات پیوسته اهل دنیای
+                  موجود طراحی اساسا مورد استفاده قرار گیرد.
+                </p>
+              </section>
+
+              <section id="details" class="page-section">
+                <h2 class="section-title">توضیحات تخصصی</h2>
+
+                <h3 class="sub-title">متن ساختگی با تولید سادگی نامفهوم</h3>
+                <p class="page-text">
+                  توضیحات تخصصی لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از
+                  صنعت چاپ، و با استفاده از طراحان گرافیک است، چاپگرها و متون
+                  بلکه روزنامه و مجله در ستون و سطرآنچنان که لازم است، و برای
+                  شرایط فعلی تکنولوژی مورد نیاز، و کاربردهای متنوع با هدف بهبود
+                  ابزارهای کاربردی می باشد، کتابهای زیادی در شصت و سه درصد گذشته
+                  حال و آینده، شناخت فراوان جامعه و متخصصان را می طلبد، تا با
+                  نرم افزارها شناخت بیشتری را برای طراحان رایانه ای علی الخصوص
+                  طراحان خلاقی، و فرهنگ پیشرو در زبان فارسی ایجاد کرد، در این
+                  صورت می توان امید داشت که تمام و دشواری موجود در ارائه
+                  راهکارها، و شرایط سخت تایپ به پایان رسد و زمان مورد نیاز شامل
+                  حروفچینی دستاوردهای اصلی، و جوابگوی سوالات پیوسته اهل دنیای
+                  موجود طراحی اساسا مورد استفاده قرار گیرد.
+                </p>
+
+                <h3 class="sub-title">
+                  از صنعت چاپ، و با استفاده از طراحان گرافیک است
+                </h3>
+                <p class="page-text collapsible" id="detailsText">
+                  توضیحات تخصصی لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از
+                  صنعت چاپ، و با استفاده از طراحان گرافیک است، چاپگرها و متون
+                  بلکه روزنامه و مجله در ستون و سطرآنچنان که لازم است، و برای
+                  شرایط فعلی تکنولوژی مورد نیاز، و کاربردهای متنوع با هدف بهبود
+                  ابزارهای کاربردی می باشد، کتابهای زیادی در شصت و سه درصد گذشته
+                  حال و آینده، شناخت فراوان جامعه و متخصصان را می طلبد، تا با
+                  نرم افزارها شناخت بیشتری را برای طراحان رایانه ای علی الخصوص
+                  طراحان خلاقی، و فرهنگ پیشرو در زبان فارسی ایجاد کرد، در این
+                  صورت می توان امید داشت که تمام و دشواری موجود در ارائه
+                  راهکارها، و شرایط سخت تایپ به پایان رسد و زمان مورد نیاز شامل
+                  حروفچینی دستاوردهای اصلی، و جوابگوی سوالات پیوسته اهل دنیای
+                  موجود طراحی اساسا مورد استفاده قرار گیرد.
+                </p>
+                <button type="button" class="more-btn" id="detailsBtn">
+                  نمایش بیشتر +
+                </button>
+              </section>
+
+              <!-- بروشورها -->
+              <section id="brochures" class="page-section">
+                <h2 class="section-title">بروشورها</h2>
+
+                <div class="brochure-slider">
+                  <div class="swiper blue-dots" id="brochureSwiper" dir="rtl">
+                    <div class="swiper-wrapper"></div>
+                    <div class="swiper-pagination"></div>
+                  </div>
+                  <button type="button" class="slider-btn brochure-prev">
+                    <i class="bi bi-arrow-right"></i>
+                  </button>
+                  <button type="button" class="slider-btn brochure-next">
+                    <i class="bi bi-arrow-left"></i>
+                  </button>
+                </div>
+              </section>
+
+              <!-- مشخصات محصول -->
+              <section id="specs" class="page-section">
+                <div class="tab-label">
+                  <i class="bi bi-file-text"></i> بروشورها
+                </div>
+                <h2 class="section-title section-title-lg">مشخصات محصول</h2>
+                <h3 class="specs-sub">مشخصات</h3>
+
+                <div class="row row-cols-1 row-cols-md-2 gx-3 gy-0">
+                  <div class="col spec-col">
+                    <div class="spec-item">
+                      <span class="spec-label">روش مصرف</span
+                      ><span class="spec-value">خوراکی</span>
+                    </div>
+                  </div>
+                  <div class="col spec-col">
+                    <div class="spec-item">
+                      <span class="spec-label">شکل محصول</span
+                      ><span class="spec-value">قرص</span>
+                    </div>
+                  </div>
+                  <div class="col spec-col">
+                    <div class="spec-item">
+                      <span class="spec-label">مناسب برای</span
+                      ><span class="spec-value">کودکان</span>
+                    </div>
+                  </div>
+                  <div class="col spec-col">
+                    <div class="spec-item">
+                      <span class="spec-label">منع مصرف</span
+                      ><span class="spec-value">ندارد</span>
+                    </div>
+                  </div>
+                  <div class="col spec-col">
+                    <div class="spec-item">
+                      <span class="spec-label">وزن بسته</span
+                      ><span class="spec-value">۵۰۰ گرم</span>
+                    </div>
+                  </div>
+                  <div class="col spec-col">
+                    <div class="spec-item">
+                      <span class="spec-label">کشور تولید کننده</span
+                      ><span class="spec-value">ایران</span>
+                    </div>
+                  </div>
+                </div>
+              </section>
+
+              <!-- دیدگاه‌ها -->
+              <section id="reviews" class="page-section">
+                <h2 class="section-title">دیدگاه‌ها</h2>
+
+                <div class="inset">
+                  <div class="row g-3">
+                    <!-- فرم (سمت راست) -->
+                    <div class="col-md-6">
+                      <form id="reviewForm" novalidate>
+                        <p class="form-lead">
+                          با نوشتن دیدگاه خود، به دیگران در انتخاب این کالا
+                          مشاوره دهید.
+                        </p>
+
+                        <label for="reviewName" class="form-lbl"
+                          >نام و نام خانوادگی</label
+                        >
+                        <input
+                          type="text"
+                          id="reviewName"
+                          class="form-control review-input"
+                        />
+
+                        <label for="reviewText" class="form-lbl"
+                          >متن دیدگاه</label
+                        >
+                        <textarea
+                          id="reviewText"
+                          class="form-control review-input review-textarea"
+                        ></textarea>
+
+                        <p id="reviewError" class="form-error d-none">
+                          لطفاً نام و متن دیدگاه را وارد کنید.
+                        </p>
+
+                        <div class="rate-row">
+                          <div class="rate-scale">
+                            <label class="rate-item"
+                              ><input type="radio" name="rate" value="1" /><span
+                                >خیلی بد</span
+                              ></label
+                            >
+                            <label class="rate-item"
+                              ><input type="radio" name="rate" value="2" /><span
+                                >بد</span
+                              ></label
+                            >
+                            <label class="rate-item"
+                              ><input
+                                type="radio"
+                                name="rate"
+                                value="3"
+                                checked
+                              /><span>معمولی</span></label
+                            >
+                            <label class="rate-item"
+                              ><input type="radio" name="rate" value="4" /><span
+                                >خوب</span
+                              ></label
+                            >
+                            <label class="rate-item"
+                              ><input type="radio" name="rate" value="5" /><span
+                                >عالی</span
+                              ></label
+                            >
+                          </div>
+                          <button type="submit" class="send-btn">
+                            ارسال دیدگاه
+                          </button>
+                        </div>
+                      </form>
+                    </div>
+
+                    <!-- قوانین (سمت چپ) -->
+                    <div class="col-md-6 rules">
+                      <h3>شرایط و قوانین دیدگاه</h3>
+                      <p>
+                        لازم است محتوای ارسالی منطبق برعرف و شئونات جامعه و عاری
+                        از لحن تند، تمسخرو توهین باشد.
+                      </p>
+                      <p>
+                        از ارسال لینک سایت‌های دیگر و ارایه‌ی اطلاعات شخصی نظیر
+                        شماره تماس، ایمیل و آی‌دی شبکه‌های اجتماعی پرهیز کنید.
+                      </p>
+                      <p>
+                        در نظر داشته باشید هدف نهایی از ارائه‌ی دیدگاه درباره‌ی
+                        کالا ارائه‌ی اطلاعات مشخص و مفید برای راهنمایی سایر
+                        کاربران در فرآیند انتخاب و خرید یک محصول است.
+                      </p>
+                    </div>
+                  </div>
+
+                  <div id="reviewList" class="review-list"></div>
+                </div>
+              </section>
+
+              <!-- پرسش و پاسخ -->
+              <section id="qa" class="page-section">
+                <div class="inset">
+                  <div class="row g-3">
+                    <div class="col-lg-3">
+                      <h2 class="section-title">پرسش و پاسخ</h2>
+                      <p class="qa-sub">
+                        شما شما هم درباره این کالا پرسش ثبت کنید
+                      </p>
+                      <button type="button" class="qa-btn" id="askBtn">
+                        ثبت پرسش
+                      </button>
+                    </div>
+                    <div class="col-lg-9" id="qaList"></div>
+                  </div>
+                </div>
+              </section>
+
+              <!-- سوالات متداول -->
+              <section id="faq" class="page-section">
+                <h2 class="section-title">سوالات متداول</h2>
+
+                <div class="accordion faq" id="faqAccordion">
+                  <div class="accordion-item">
+                    <h3 class="accordion-header">
+                      <button
+                        class="accordion-button"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#faq1"
+                      >
+                        لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت
+                      </button>
+                    </h3>
+                    <div
+                      id="faq1"
+                      class="accordion-collapse collapse show"
+                      data-bs-parent="#faqAccordion"
+                    >
+                      <div class="accordion-body">
+                        لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت
+                        چاپ، و با استفاده از طراحان گرافیک است، چاپگرها و متون
+                        بلکه روزنامه و مجله در ستون و سطرآنچنان که لازم است، و
+                        برای شرایط فعلی تکنولوژی مورد نیاز، و کاربردهای متنوع با
+                        هدف بهبود ابزارهای کاربردی می باشد
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="accordion-item">
+                    <h3 class="accordion-header">
+                      <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#faq2"
+                      >
+                        لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت
+                      </button>
+                    </h3>
+                    <div
+                      id="faq2"
+                      class="accordion-collapse collapse"
+                      data-bs-parent="#faqAccordion"
+                    >
+                      <div class="accordion-body">
+                        لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت
+                        چاپ، و با استفاده از طراحان گرافیک است، چاپگرها و متون
+                        بلکه روزنامه و مجله در ستون و سطرآنچنان که لازم است، و
+                        برای شرایط فعلی تکنولوژی مورد نیاز، و کاربردهای متنوع با
+                        هدف بهبود ابزارهای کاربردی می باشد
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="accordion-item">
+                    <h3 class="accordion-header">
+                      <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#faq3"
+                      >
+                        لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت
+                      </button>
+                    </h3>
+                    <div
+                      id="faq3"
+                      class="accordion-collapse collapse"
+                      data-bs-parent="#faqAccordion"
+                    >
+                      <div class="accordion-body">
+                        لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت
+                        چاپ، و با استفاده از طراحان گرافیک است، چاپگرها و متون
+                        بلکه روزنامه و مجله در ستون و سطرآنچنان که لازم است، و
+                        برای شرایط فعلی تکنولوژی مورد نیاز، و کاربردهای متنوع با
+                        هدف بهبود ابزارهای کاربردی می باشد
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </section>
+            </div>
+
+            <!-- باکس خرید چسبان (در موبایل مخفی است) -->
+            <div class="col-lg-auto side-col d-none d-lg-block">
+              <div class="side-sticky">
+                <div class="buy-box">
+                  <div class="mini-product">
+                    <img
+                      class="mini-img"
+                      src="images/product-main.webp"
+                      alt=""
+                    />
+                    <strong class="mini-name">پودر رولاکس پلاس</strong>
+                  </div>
+
+                  <div class="buy-row">
+                    فروشنده: <strong class="text-primary">داروپ</strong>
+                  </div>
+                  <div class="buy-row">گارانتی: <strong>سام سرویس</strong></div>
+                  <div class="buy-row">
+                    <i class="bi bi-info-circle"></i> پربازدیدترین کالای فروشگاه
+                  </div>
+
+                  <div class="price-row">
+                    <span>قیمت:</span>
+                    <div class="price">
+                      <del>۱۷۵,۰۰۰ تومان</del>
+                      <div class="price-now">
+                        <strong>۱۵۷,۵۰۰</strong> تومان
+                      </div>
+                    </div>
+                  </div>
+
+                  <button type="button" class="buy-btn add-to-cart">
+                    <span class="buy-btn-icon"
+                      ><i class="bi bi-cart3"></i
+                    ></span>
+                    اضافه به سبد خرید
+                  </button>
+                </div>
+
+                <div class="side-box">
+                  <i class="bi bi-telephone"></i>
+                  <span>برای مشاوره با شماره ۰۹۱۱۰۰۰۱۳۷۰ تماس بگیرید.</span>
+                </div>
+
+                <div class="side-box d-block">
+                  <div class="mb-3">
+                    این محصول را می‌توانید اقساطی تهیه کنید.
+                  </div>
+                  <img
+                    src="images/installments.png"
+                    class="installments-img"
+                    alt="درگاه‌های اقساط"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- فوتر -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="row g-4">
+          <!-- لوگو و نشان‌ها -->
+          <div class="col-lg-3">
+            <img
+              src="images/footer-logo.png"
+              class="footer-logo"
+              alt="LOREM IPSUM"
+            />
+            <div class="footer-badges">
+              <a href="#"
+                ><img src="images/logo-mellat-bank.webp" alt="بانک ملت"
+              /></a>
+              <a href="#"
+                ><img src="images/logo-enamad.png" alt="نماد اعتماد الکترونیکی"
+              /></a>
+              <a href="#"
+                ><img
+                  src="images/logo-majazi.webp"
+                  alt="عضو اتحادیه کشوری کسب و کارهای مجازی"
+              /></a>
+              <a href="#"
+                ><img src="images/logo-samandehi.webp" alt="ساماندهی"
+              /></a>
+              <a href="#"
+                ><img src="images/logo-khallagh.png" alt="شرکت‌های دانش‌بنیان"
+              /></a>
+            </div>
+          </div>
+
+          <!-- اطلاعات -->
+          <div class="col-6 col-lg-2">
+            <h3 class="footer-title">اطلاعات</h3>
+            <ul class="footer-list">
+              <li><a href="#">درباره آژانس لورم اپیسوم</a></li>
+              <li><a href="#">روش پرداخت</a></li>
+              <li><a href="#">شرایط ارسال محصول</a></li>
+            </ul>
+          </div>
+
+          <!-- خدمات مشتریان -->
+          <div class="col-6 col-lg-2">
+            <h3 class="footer-title">خدمات مشتریان</h3>
+            <ul class="footer-list">
+              <li><a href="#">درباره آژانس لورم اپیسوم</a></li>
+              <li><a href="#">روش پرداخت</a></li>
+              <li><a href="#">شرایط ارسال محصول</a></li>
+            </ul>
+          </div>
+
+          <!-- راهنمای خرید -->
+          <div class="col-6 col-lg-2">
+            <h3 class="footer-title">راهنمای خرید</h3>
+            <ul class="footer-list">
+              <li><a href="#">سقل تقفل</a></li>
+              <li><a href="#">تقفلثشسقل</a></li>
+              <li><a href="#">شرایط فروش اقساطی</a></li>
+            </ul>
+          </div>
+
+          <!-- راه‌های ارتباطی -->
+          <div class="col-6 col-lg-3">
+            <h3 class="footer-title">راه‌های ارتباطی</h3>
+            <ul class="footer-contact">
+              <li>
+                <i class="bi bi-geo-alt"></i>
+                <span>کاشان، شهرک صنعتی فتح المبین</span>
+              </li>
+              <li>
+                <i class="bi bi-envelope"></i>
+                <a href="mailto:info@daroop.com">info@daroop.com</a>
+              </li>
+              <li>
+                <i class="bi bi-telephone"></i>
+                <a href="tel:09110001370">۰۹۱۱۰۰۰۱۳۷۰</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- معرفی فروشگاه -->
+        <div class="footer-about">
+          <h2 class="footer-about-title">فروشگاه اینترنتی لورم اپیسوم</h2>
+          <p>
+            توضیحات فوترلورم اپیسوم‌متن ساختگی با تولید سادگی نامفهوم از صنعت
+            چاپ، و با استفاده از طراحان گرافیک است، چاپگرها و متون بلکه روزنامه
+            و مجله در ستون و سطرآنچنان که لازم است، و برای شرایط فعلی تکنولوژی
+            مورد نیاز، و کاربردهای متنوع با هدف بهبود ابزارهای کاربردی می باشد،
+            کتابهای زیادی در شصت و سه درصد گذشته، حال و آینده، شناخت فراوان
+            جامعه و متخصصان را می طلبد، تا با نرم افزارها شناخت بیشتری را برای
+            طراحان رایانه ای علی الخصوص طراحان خلاقی، و فرهنگ پیشرو در زبان
+            فارسی ایجاد کرد، در این صورت می توان امید داشت که تمام و دشواری
+            موجود در ارائه راهکارها، و شرایط سخت تایپ به پایان رسد و زمان مورد
+            نیاز شامل حروفچینی دستاوردهای اصلی، و جوابگوی سوالات پیوسته اهل
+            دنیای موجود طراحی اساسا مورد استفاده قرار گیرد.
+          </p>
+        </div>
+      </div>
+
+      <!-- ردیف پایین (خط جداکننده تمام‌عرض) -->
+      <div class="footer-bottom">
+        <div class="container">
+          <div class="row g-3">
+            <div class="col-lg-7">
+              <p class="copyright">
+                تمامی حقوق مادی و معنوی سایت برای فروشگاه اینترنتی لورمی (پخش
+                انواع کالاهای بهداشتی و دارو‌خانه‌ای) محفوظ می‌باشد. هرگونه
+                کپی‌برداری بدون ذکر منبع مجاز نمی‌باشد.
+              </p>
+            </div>
+            <div class="col-lg-5 social">
+              <a href="#" aria-label="چت"><i class="bi bi-chat-dots"></i></a>
+              <a href="#" aria-label="اینستاگرام"
+                ><i class="bi bi-instagram"></i
+              ></a>
+              <a href="#" aria-label="تلگرام"><i class="bi bi-send"></i></a>
+              <a href="#" aria-label="واتساپ"><i class="bi bi-whatsapp"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- مودال بزرگنمایی تصویر -->
+    <div class="modal fade" id="zoomModal" tabindex="-1">
+      <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content p-3">
+          <img id="zoomImage" class="w-100" alt="" />
+        </div>
+      </div>
+    </div>
+
+    <!-- مودال ثبت پرسش / پاسخ -->
+    <div class="modal fade" id="qaModal" tabindex="-1">
+      <div class="modal-dialog modal-dialog-centered">
+        <form class="modal-content" id="qaForm" novalidate>
+          <div class="modal-header">
+            <h5 class="modal-title" id="qaModalTitle">ثبت پرسش</h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <textarea
+              id="qaInput"
+              class="form-control review-input"
+              rows="4"
+              style="height: auto"
+            ></textarea>
+          </div>
+          <div class="modal-footer">
+            <button type="submit" class="btn btn-primary">ثبت</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="main.js"></script>
+  </body>
+</html>
