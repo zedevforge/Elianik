@@ -1,0 +1,31 @@
+@use "./variables" as *;
+/* ========== پایه ========== */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Vazirmatn", Tahoma, sans-serif;
+  font-variant-numeric: normal;
+  font-size: 14px;
+  color: $ink;
+}
+
+a {
+  text-decoration: none;
+}
+
+.btn-primary {
+  --bs-btn-bg: #{$blue};
+  --bs-btn-border-color: #{$blue};
+  --bs-btn-hover-bg: $blue-dark;
+  --bs-btn-hover-border-color: $blue-dark;
+}
+
+.text-primary {
+  color: $blue !important;
+}
+
+.nav-pills {
+  --bs-nav-pills-link-active-bg: #{$blue};
+}

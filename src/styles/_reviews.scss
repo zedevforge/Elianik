@@ -1,0 +1,319 @@
+@use "./variables" as *;
+.inset {
+  padding-inline: 10px; /* محتوا کمی تو‌رفته‌تر از تیتر */
+}
+
+#reviews {
+  padding-bottom: 50px;
+}
+
+#qa {
+  padding-bottom: 63px;
+}
+
+#faq {
+  padding-bottom: 23px;
+}
+
+/* ----- فرم دیدگاه ----- */
+.form-lead {
+  margin: 0 0 12px;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.form-lbl {
+  display: block;
+  margin: 0 0 2px;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.review-input {
+  height: 36px;
+  border: 1px solid #c8c8c8;
+  border-radius: 10px;
+  font-size: 14px;
+  box-shadow: none;
+}
+
+.review-input:focus {
+  border-color: $blue;
+  box-shadow: none;
+}
+
+.review-textarea {
+  height: 143px;
+}
+
+.review-input.invalid {
+  border-color: $price;
+}
+
+.form-error {
+  margin: 8px 0 0;
+  font-size: 12px;
+  color: $price;
+}
+
+.rate-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 7px;
+}
+
+.rate-scale {
+  position: relative;
+  display: flex;
+}
+
+/* خط واصل بین دایره‌ها */
+.rate-scale::before {
+  content: "";
+  position: absolute;
+  top: 7px;
+  right: 32px;
+  left: 32px;
+  height: 2px;
+  background: #adadad;
+}
+
+.rate-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  width: 64px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.rate-item input {
+  position: relative;
+  z-index: 1;
+  width: 15px;
+  height: 15px;
+  margin: 0;
+  border: 2px solid #adadad;
+  border-radius: 50%;
+  background: #fff;
+  appearance: none;
+}
+
+.rate-item input:checked {
+  border-color: #0b003d;
+  background: radial-gradient(#fff 0 2px, #0b003d 2.5px);
+}
+
+.rate-item input:checked + span {
+  font-weight: 700;
+}
+
+.send-btn {
+  width: 67px;
+  height: 30px;
+  border: 0;
+  border-radius: 10px;
+  background: $blue;
+  color: #fff;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+/* قوانین */
+.rules h3 {
+  margin: 0 0 3px;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.65;
+}
+
+.rules p {
+  margin: 0 0 9px;
+  font-size: 15px;
+  line-height: 1.65;
+  text-align: justify;
+}
+
+/* ----- کارت دیدگاه ----- */
+.review-list {
+  margin-top: 24px;
+}
+
+.review-card {
+  margin-bottom: 21px;
+  padding: 16px 18px 14px;
+  border: 2px solid $gray-bg;
+  border-radius: 12px;
+}
+
+.review-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding-bottom: 10px;
+  border-bottom: 1px solid $gray-bg;
+}
+
+.review-name,
+.review-date {
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.review-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end; /* تاریخ و ستاره‌ها از چپ تراز می‌شوند */
+  gap: 2px;
+}
+
+.stars {
+  display: flex;
+  gap: 10px;
+  font-size: 15px;
+  color: $blue;
+}
+
+.review-text {
+  margin: 12px 0 0;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* ----- پرسش و پاسخ ----- */
+.qa-sub {
+  margin: 0 0 8px;
+  font-size: 12px;
+  color: #495057;
+}
+
+.qa-btn {
+  width: 100%;
+  height: 46px;
+  border: 2px solid $blue;
+  border-radius: 12px;
+  background: #fff;
+  font-size: 15px;
+  color: #000;
+}
+
+.qa-btn:hover {
+  background: $gray-bg;
+}
+
+.qa-item + .qa-item {
+  margin-top: 40px;
+}
+
+.qa-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+}
+
+.avatar {
+  flex-shrink: 0;
+  width: 38px;
+  height: 38px;
+}
+
+.qa-q-text {
+  padding-top: 3px;
+  font-size: 15px;
+  line-height: 1.7;
+  color: #000;
+}
+
+.qa-date {
+  font-size: 11px;
+  color: #9a9a9a;
+}
+
+.qa-answer {
+  gap: 11px;
+  margin-block-start: 34px;
+  margin-inline-start: 39px; /* تورفتگی پاسخ */
+}
+
+.qa-a-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 23px;
+  font-size: 12px;
+  color: #222;
+}
+
+.seller-badge {
+  padding: 0 10px;
+  border-radius: 12px;
+  background: $blue;
+  font-size: 10px;
+  line-height: 23px;
+  color: #fff;
+}
+
+.qa-a-text {
+  margin-top: 6px;
+  font-size: 11.5px;
+  line-height: 1.7;
+  color: #333;
+}
+
+.qa-answer .qa-date {
+  margin-top: 12px;
+}
+
+.reply-btn {
+  display: block;
+  margin-block-start: 36px;
+  margin-inline-start: 21px;
+  padding: 0;
+  border: 0;
+  background: none;
+  font-size: 12px;
+  color: #1672dd;
+}
+
+/* ----- سوالات متداول ----- */
+.faq {
+  --bs-accordion-btn-active-icon: var(
+    --bs-accordion-btn-icon
+  ); /* فلش باز و بسته هر دو تیره */
+  --bs-accordion-btn-icon-width: 14px;
+}
+
+.faq .accordion-item {
+  margin-bottom: 15px;
+  border: 0;
+  background: none;
+}
+
+.faq .accordion-button {
+  height: 72px;
+  padding: 0 23px;
+  border-radius: 30px !important;
+  background: $gray-bg;
+  box-shadow: none;
+  font-size: 15px;
+  color: #212529;
+}
+
+.faq .accordion-button:not(.collapsed) {
+  background: $gray-bg;
+  box-shadow: none;
+  font-weight: 600;
+  color: $blue;
+}
+
+.faq .accordion-body {
+  padding: 20px 23px 22px 50px;
+  font-size: 15px;
+  line-height: 1.75;
+  text-align: justify;
+  color: #212529;
+}

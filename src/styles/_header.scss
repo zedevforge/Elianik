@@ -1,0 +1,120 @@
+@use "./variables" as *;
+.site-header {
+  border-bottom: 2px solid $gray-bg;
+}
+
+.logo {
+  margin-inline-end: -10px;
+}
+
+.header-logo {
+  display: block;
+  width: 118px;
+  height: auto;
+}
+
+.category-btn {
+  height: 52px;
+  padding-inline: 24px;
+  border-radius: 18px;
+  font-weight: 700;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  flex: 1 1 100%;
+  order: 10; /* موبایل: ردیف جدا */
+  height: 52px;
+  padding-inline: 18px;
+  background: $gray-bg;
+  border-radius: 16px;
+}
+
+.search-box input {
+  flex: 1;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  font-size: 14px;
+  color: $text-gray;
+}
+
+.search-box input::placeholder {
+  color: $text-gray;
+}
+
+.search-box button {
+  border: 0;
+  background: transparent;
+  color: $blue;
+  font-size: 20px;
+}
+
+/* شهر، کاربر، سبد: هر سه یک ظاهر دارند */
+.header-actions {
+  display: flex;
+  gap: 12px;
+  margin-inline-start: auto; /* می‌رود انتهای سمت چپ */
+}
+
+.icon-box {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-width: 52px;
+  height: 52px;
+  background: #fff;
+  border: 1px solid $gray-bg;
+  border-radius: 14px;
+  color: $blue;
+  font-size: 22px;
+}
+
+.city-btn {
+  padding-inline: 20px;
+  font-size: 13px;
+  color: $text-gray;
+}
+
+.city-btn i {
+  color: $blue;
+  font-size: 20px;
+}
+
+.cart-badge {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  min-width: 18px;
+  height: 18px;
+  background: #fff;
+  border: 1.5px solid $ink;
+  border-radius: 50%;
+  color: $ink;
+  font-size: 10px;
+  line-height: 15px;
+  text-align: center;
+}
+
+@media (min-width: 992px) {
+  .search-box {
+    flex: 0 1 512px;
+    order: 0;
+    /* ۱۶px گپ پیش‌فرض + این مقدار = حدود ۹۳px در دسکتاپ بزرگ */
+    margin-inline-start: clamp(0px, 5.5vw, 77px);
+  }
+}
+
+/* ===== مسیر راهنما ===== */
+.breadcrumb {
+  --bs-breadcrumb-divider-color: $ink;
+  --bs-breadcrumb-item-active-color: $ink;
+  font-size: 13px;
+}
+
+.breadcrumb a {
+  color: $ink;
+}

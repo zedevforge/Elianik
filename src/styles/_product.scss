@@ -1,0 +1,407 @@
+@use "./variables" as *;
+.product-card {
+  padding: 24px;
+  border: 2px solid $gray-bg;
+  border-radius: 28px;
+}
+
+.dot {
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  background: $blue;
+}
+
+/* ----- گالری ----- */
+.gallery-box {
+  position: relative;
+  background: $gray-bg;
+  border-radius: 24px;
+  overflow: hidden;
+}
+
+.gallery-swiper {
+  --swiper-pagination-bullet-size: 8px;
+  --swiper-pagination-bullet-inactive-color: $blue;
+  --swiper-pagination-bullet-inactive-opacity: 1;
+  --swiper-pagination-bullet-horizontal-gap: 3px;
+}
+
+.gallery-swiper img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: contain;
+}
+
+.gallery-swiper .swiper-pagination.swiper-pagination-bullets {
+  left: 50%;
+  bottom: 14px;
+  width: auto;
+  padding: 6px 10px;
+  background: #fff;
+  border-radius: 20px;
+  transform: translateX(-50%);
+}
+
+.gallery-swiper .swiper-pagination-bullet-active {
+  width: 24px;
+  border-radius: 8px;
+}
+
+.gallery-tools {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.gallery-tools button,
+.gallery-tools a {
+  padding: 0;
+  border: 0;
+  background: none;
+  font-size: 22px;
+  line-height: 1;
+  color: $ink;
+}
+
+.gallery-thumbs {
+  display: flex;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.thumb {
+  position: relative;
+  flex: 1;
+  aspect-ratio: 1;
+  padding: 6px;
+  border: 0;
+  border-radius: 18px;
+  background: $gray-bg;
+  overflow: hidden;
+}
+
+.thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 12px;
+}
+
+.thumb.active {
+  box-shadow: 0 0 0 2px $blue;
+}
+
+.thumb-play {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  color: #fff;
+  filter: drop-shadow(0 0 4px rgba(0, 0, 0, 0.4));
+}
+
+/* ----- ردیف بالا + نوار فروش ویژه ----- */
+.top-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.sale-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 24px;
+  padding: 6px 10px;
+  background: $gray-bg;
+  border-radius: 20px;
+}
+
+.discount-badge {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: $blue;
+  color: #fff;
+  line-height: 1.1;
+}
+
+.discount-badge strong {
+  font-size: 15px;
+}
+
+.discount-badge small {
+  font-size: 9px;
+}
+
+.sale-title {
+  font-size: 16px;
+  color: $navy;
+}
+
+.countdown {
+  display: flex;
+  gap: 20px;
+}
+
+.countdown div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  line-height: 1.3;
+}
+
+.countdown strong {
+  font-size: 18px;
+  color: $blue;
+}
+
+.countdown span {
+  font-size: 12px;
+  color: #8babd6;
+}
+
+@media (max-width: 575px) {
+  .sale-strip {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+/* ----- اطلاعات ----- */
+.brand-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+}
+
+.brand-row a {
+  color: $blue;
+}
+
+.brand-logo {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: $gray-bg;
+}
+
+.product-title {
+  margin-bottom: 4px;
+  font-size: 24px;
+  font-weight: 700;
+  color: $navy;
+}
+
+.product-en {
+  margin-bottom: 20px;
+  font-size: 12px;
+  font-weight: 700;
+  color: $navy;
+}
+
+.rating {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+}
+
+.rating .bi-star-fill {
+  color: $blue;
+}
+
+/* دایره‌های رنگ */
+.color-dot {
+  width: 48px;
+  height: 48px;
+  padding: 6px;
+  border: 2px solid $gray-bg;
+  border-radius: 50%;
+  background: #fff;
+}
+
+.color-dot::before {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background: var(--c);
+}
+
+.color-dot.active {
+  border-color: $blue;
+}
+
+/* توضیحات کوتاه (۵ خط) */
+.desc-clamp {
+  display: -webkit-box;
+  -webkit-line-clamp: 5;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  margin-bottom: 20px;
+  font-size: 13px;
+  line-height: 2.1;
+}
+
+.more-link {
+  padding: 0;
+  border: 0;
+  background: none;
+  font-size: 12px;
+  font-weight: 700;
+  color: $ink;
+}
+
+/* ویژگی‌ها */
+.features {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.feature {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 6px 12px;
+  border-inline-start: 2px solid $gray-bg;
+  font-size: 12px;
+  text-align: center;
+}
+
+.feature strong {
+  font-size: 13px;
+}
+
+.feature:nth-child(2n + 1) {
+  border-inline-start: 0;
+}
+
+@media (min-width: 768px) {
+  .features {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .feature:nth-child(2n + 1) {
+    border-inline-start: 2px solid $gray-bg;
+  }
+  .feature:nth-child(4n + 1) {
+    border-inline-start: 0;
+  }
+}
+
+@media (max-width: 575px) {
+  .product-card {
+    padding: 16px;
+  }
+}
+
+/* ----- ستون خرید ----- */
+.buy-box,
+.side-box {
+  border: 2px solid $gray-bg;
+  border-radius: 22px;
+}
+
+.buy-box {
+  padding: 6px 20px 20px;
+}
+
+.buy-row {
+  padding: 14px 0;
+  border-bottom: 2px solid $gray-bg;
+  font-size: 13px;
+}
+
+.price-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 0;
+  font-size: 13px;
+}
+
+.price {
+  text-align: left;
+}
+
+.price del {
+  display: block;
+  font-size: 12px;
+  color: #474747;
+}
+
+.price-now {
+  font-size: 14px;
+  font-weight: 800;
+  color: $price;
+}
+
+.price-now strong {
+  font-size: 26px;
+}
+
+.buy-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  height: 48px;
+  border: 0;
+  border-radius: 24px;
+  background: $blue;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.buy-btn:hover {
+  background: $blue-dark;
+}
+
+.buy-btn:disabled {
+  background: #b6c4d9;
+}
+
+.buy-btn-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #fff;
+  color: $blue;
+  font-size: 15px;
+}
+
+.side-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 10px;
+  padding: 16px 16px;
+  font-size: 12px;
+}
+
+.side-box > i {
+  font-size: 21px;
+}
