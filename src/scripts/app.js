@@ -3,4 +3,7 @@ import "bootstrap-icons/font/bootstrap-icons.css";
 import "swiper/css/bundle";
 
 import "../styles/main.scss";
+
 import "./main.js";
+import "./related-products.js";
+import "./feedback.js";
