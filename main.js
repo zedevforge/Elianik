@@ -1,5 +1,4 @@
 // ========== گالری ==========
-// ========== گالری ==========
 const gallery = new Swiper("#gallerySwiper", {
   pagination: { el: "#gallerySwiper .swiper-pagination", clickable: true },
 });
