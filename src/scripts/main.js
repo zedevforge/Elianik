@@ -1,3 +1,5 @@
+import * as bootstrap from "bootstrap";
+import Swiper from "swiper/bundle";
 // ========== گالری ==========
 const gallery = new Swiper("#gallerySwiper", {
   pagination: { el: "#gallerySwiper .swiper-pagination", clickable: true },
@@ -96,31 +98,31 @@ const products = [
     name: "قرص مکمل یونی زینک ابیان دارو بسته ۶۰ عددی",
     category: "دارو گیاهی کبد",
     price: "۳,۰۰۰,۰۰۰",
-    img: "images/related-1.webp",
+    img: "/images/related-1.webp",
   },
   {
     name: " قرص ویتامین دی ۱۰۰۰ میلی گرم هلث اید بسته ۳۰ عددی ",
     category: "دارو گیاهی کبد",
     price: "۲,۵۰۰,۰۰۰",
-    img: "images/related-2.webp",
+    img: "/images/related-2.webp",
   },
   {
     name: "استیک دئودورانت مردانه کامان فاقد آلومینیوم حجم ۷۵ میلی لیتر ",
     category: "مراقبت پوست",
     price: "۲,۰۰۰,۰۰۰",
-    img: "images/related-3.webp",
+    img: "/images/related-3.webp",
   },
   {
     name: " قرص فولیک اسید و ید یولیک جالینوس بسته ۵۰ عددی",
     category: "لوازم پزشکی ارتوپدی",
     price: "۱,۰۰۰,۰۰۰",
-    img: "images/related-4.jpg",
+    img: "/images/related-4.jpg",
   },
   {
     name: "نوار تست قند خون آوان مدل AGMO۱ مجموعه ۵۰ عددس ",
     category: "دستگاه تست قند خون",
     price: "۴۵,۵۰۰,۰۰۰",
-    img: "images/related-5.webp",
+    img: "/images/related-5.webp",
   },
 ];
 // عکس فقط ۵ کالا را نشان می‌دهد، ولی ۵ نقطه یعنی حدود ۹ کالا.
@@ -158,7 +160,7 @@ function renderRelated(tab) {
       <a href="#" class="pcard">
                 <div class="pcard-media">
           <img src="${p.img}" alt="${p.name}">
-          <span class="brand-badge"><img src="images/logo-ghaem.jpg" alt="قائم دارو"></span>
+          <span class="brand-badge"><img src="/images/logo-ghaem.jpg" alt="قائم دارو"></span>
           
         </div>
         <h3 class="pcard-title">${p.name}</h3>
@@ -233,11 +235,11 @@ setInterval(updateCountdown, 1000);
 
 // ========== اسلایدر بروشورها ==========
 const brochures = [
-  { title: "عکاسی مقدماتی", img: "images/brochure-1.png" },
-  { title: "بنر محصولات", img: "images/brochure-2.png" },
-  { title: "مکمل های ضدافسردگی", img: "images/brochure-3.png" },
-  { title: "مکمل های سلامت گوارش", img: "images/brochure-4.png" },
-  { title: "مکمل های دیابت", img: "images/brochure-5.png" },
+  { title: "عکاسی مقدماتی", img: "/images/brochure-1.png" },
+  { title: "بنر محصولات", img: "/images/brochure-2.png" },
+  { title: "مکمل های ضدافسردگی", img: "/images/brochure-3.png" },
+  { title: "مکمل های سلامت گوارش", img: "/images/brochure-4.png" },
+  { title: "مکمل های دیابت", img: "/images/brochure-5.png" },
 ];
 
 // عکس ۵ نقطه دارد یعنی حدود ۹ بروشور، ولی فقط ۵ تا دیده می‌شود.
@@ -379,7 +381,7 @@ function renderQA() {
       (q, i) => `
     <div class="qa-item">
       <div class="qa-row">
-        <img class="avatar" src="images/avatar.png" alt="">
+        <img class="avatar" src="/images/avatar.png" alt="">
         <div>
           <div class="qa-q-text">${esc(q.text)}</div>
           <div class="qa-date">${q.date}</div>
@@ -390,7 +392,7 @@ function renderQA() {
         .map(
           (a) => `
         <div class="qa-row qa-answer">
-          <img class="avatar" src="images/avatar.png" alt="">
+          <img class="avatar" src="/images/avatar.png" alt="">
           <div>
             <div class="qa-a-head">
               <strong>${esc(a.name)}</strong>

@@ -4,7 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
   },
   "keywords": [],
   "author": "",
@@ -20,7 +22,9 @@
   "devDependencies": {
     "bootstrap": "5.3.3",
     "bootstrap-icons": "1.11.3",
+    "sass": "^1.108.2",
     "swiper": "^11.2.10",
-    "vazirmatn": "33.0.3"
+    "vazirmatn": "33.0.3",
+    "vite": "^8.4.1"
   }
 }
